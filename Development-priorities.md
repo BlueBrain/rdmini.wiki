@@ -1,6 +1,4 @@
-# Development priorities
-
-Not necessarily in order:
+Development priorities, not necessarily in order:
 
 1. Parallel realizations with OpenMP. Thence a parallel SSA that can share common data and optimize data layouts.
 2. OpenACC version of (1)
