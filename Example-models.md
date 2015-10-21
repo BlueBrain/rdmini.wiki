@@ -1,0 +1,3 @@
+The `demo/models.yaml` file contains some models adapted from the literature.
+
+Details …
